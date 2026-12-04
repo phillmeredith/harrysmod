@@ -1,5 +1,5 @@
 {
-  "latest": "4.12.0",
+  "latest": "4.13.0",
   "update_names": {
     "4.0": "Foals and Flying",
     "4.1": "Harry's Designs",
@@ -12,9 +12,23 @@
     "4.8": "Creators' Horses",
     "4.9": "Smooth Horses",
     "4.11": "Builder's Wand",
-    "4.12": "Jumps and Stats"
+    "4.12": "Jumps and Stats",
+    "4.13": "Be a Horse"
   },
   "releases": [
+    {
+      "version": "4.13.0",
+      "date": "2026-12-04",
+      "file": "releases/HarrysEquestrian_v4.13.0.mcaddon",
+      "notes_for_harry": [
+        "New: Be a Horse! Hold the Horse Charm, walk up to one of your horses and tap Become",
+        "You see through the horse's eyes. Tap Camera to see yourself from behind",
+        "Your hotbar turns into moves: faster, slower, rear, buck, eat grass, shake, and More moves for lots more",
+        "Daddy and Laura can hop on your back, but you're in charge. Tap Buck off to throw them off (gently!)",
+        "Get the Horse Charm from the Horse Guide (Me, then Be a horse) or the shop. Your things come back when you stop"
+      ],
+      "fixed": []
+    },
     {
       "version": "4.12.0",
       "date": "2026-12-04",
@@ -40,7 +54,7 @@
     {
       "version": "4.9.5",
       "date": "2026-11-27",
-      "file": "releases/HarrysEquestrian_v4.9.5.mcaddon",
+      "file": "archive/HarrysEquestrian_v4.9.5.mcaddon",
       "notes_for_harry": [
         "The poses are back",
         "Another lag test: only Classic, Realistic and Naomi's horses for now. The others look Classic for a bit and come back soon"
