@@ -1,5 +1,5 @@
 {
-  "latest": "4.11.0",
+  "latest": "4.12.0",
   "update_names": {
     "4.0": "Foals and Flying",
     "4.1": "Harry's Designs",
@@ -11,9 +11,21 @@
     "4.7": "Creators' Coats",
     "4.8": "Creators' Horses",
     "4.9": "Smooth Horses",
-    "4.11": "Builder's Wand"
+    "4.11": "Builder's Wand",
+    "4.12": "Jumps and Stats"
   },
   "releases": [
+    {
+      "version": "4.12.0",
+      "date": "2026-12-04",
+      "file": "releases/HarrysEquestrian_v4.12.0.mcaddon",
+      "notes_for_harry": [
+        "New: Build a show jump! In Go riding, tap it and jump stands with a pole appear right in front of you",
+        "Change the stands, add more poles or take it away in the Jump Builder that opens",
+        "New: every horse has a Stats button at the top of its page, with jump, speed, health, friendship, food and water"
+      ],
+      "fixed": []
+    },
     {
       "version": "4.11.0",
       "date": "2026-11-28",
