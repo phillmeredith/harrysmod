@@ -1,5 +1,5 @@
 {
-  "latest": "4.13.1",
+  "latest": "4.14.0",
   "update_names": {
     "4.0": "Foals and Flying",
     "4.1": "Harry's Designs",
@@ -13,9 +13,23 @@
     "4.9": "Smooth Horses",
     "4.11": "Builder's Wand",
     "4.12": "Jumps and Stats",
-    "4.13": "Be a Horse"
+    "4.13": "Be a Horse",
+    "4.14": "Filming"
   },
   "releases": [
+    {
+      "version": "4.14.0",
+      "date": "2026-12-05",
+      "file": "releases/HarrysEquestrian_v4.14.0.mcaddon",
+      "notes_for_harry": [
+        "New: Filming! Open the Horse Guide and tap Filming to get Film Cameras and a Clapperboard",
+        "Put cameras down anywhere, then tap one and pick Look through to see what it sees. Turn to aim it, and use the buttons to zoom, tilt and raise it",
+        "Tap the Clapperboard, count down 3 2 1, and ride. Tap it again to stop",
+        "Then tap Watch it: you and your horse ride it again while the film cuts between your cameras, a drone, close ups and a slow-motion style jump shot",
+        "Turn on the iPad screen recorder before you watch to keep your film"
+      ],
+      "fixed": []
+    },
     {
       "version": "4.13.1",
       "date": "2026-12-05",
@@ -41,7 +55,7 @@
     {
       "version": "4.12.0",
       "date": "2026-12-04",
-      "file": "releases/HarrysEquestrian_v4.12.0.mcaddon",
+      "file": "archive/HarrysEquestrian_v4.12.0.mcaddon",
       "notes_for_harry": [
         "New: Build a show jump! In Go riding, tap it and jump stands with a pole appear right in front of you",
         "Change the stands, add more poles or take it away in the Jump Builder that opens",
