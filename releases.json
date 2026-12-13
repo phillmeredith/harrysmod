@@ -1,5 +1,5 @@
 {
-  "latest": "4.14.0",
+  "latest": "4.15.0",
   "update_names": {
     "4.0": "Foals and Flying",
     "4.1": "Harry's Designs",
@@ -14,9 +14,21 @@
     "4.11": "Builder's Wand",
     "4.12": "Jumps and Stats",
     "4.13": "Be a Horse",
-    "4.14": "Filming"
+    "4.14": "Filming",
+    "4.15": "Teleport"
   },
   "releases": [
+    {
+      "version": "4.15.0",
+      "date": "2026-12-13",
+      "file": "releases/HarrysEquestrian_v4.15.0.mcaddon",
+      "notes_for_harry": [
+        "New: Teleport! Open the Horse Guide and tap Teleport to go straight to the palace, the market, the pyramid and all your old builds",
+        "Every place has a little picture so you know where you're going",
+        "Riding? Your horse comes with you, and the riding centre button takes you home"
+      ],
+      "fixed": []
+    },
     {
       "version": "4.14.0",
       "date": "2026-12-05",
@@ -42,7 +54,7 @@
     {
       "version": "4.13.0",
       "date": "2026-12-04",
-      "file": "releases/HarrysEquestrian_v4.13.0.mcaddon",
+      "file": "archive/HarrysEquestrian_v4.13.0.mcaddon",
       "notes_for_harry": [
         "New: Be a Horse! Hold the Horse Charm, walk up to one of your horses and tap Become",
         "You see through the horse's eyes. Tap Camera to see yourself from behind",
