@@ -1,0 +1,36 @@
+# A second Bedrock server beside Harry's world: the Sky Islands world.
+# Lives in /opt/sky-server (its own data folder), so Harry's world in /opt/harry-server is never touched.
+# No helper here on purpose: no automatic add-on updates, no automatic installs.
+name: sky
+services:
+  bds:
+    image: itzg/minecraft-bedrock-server:latest
+    container_name: sky-bds
+    network_mode: host
+    restart: unless-stopped
+    stdin_open: true
+    tty: true
+    environment:
+      EULA: "TRUE"
+      VERSION: ${MC_VERSION:-LATEST}
+      SERVER_NAME: "Sky Islands"
+      LEVEL_NAME: "Sky Islands"
+      SERVER_PORT: ${SKY_PORT:-19134}       # Harry's server keeps 19132/19133
+      SERVER_PORT_V6: ${SKY_PORT_V6:-19135}
+      TRANSPORT: nethernet
+      SERVER_UDP_PORTS: ${SKY_UDP_PORTS:-<public_ipv4>:19141:19141}  # inside the 19140-19155 range already open
+      ONLINE_MODE: "true"
+      ALLOW_LIST: "true"                    # data/allowlist.json is a copy of Harry's server's list
+      DEFAULT_PLAYER_PERMISSION_LEVEL: operator
+      TEXTUREPACK_REQUIRED: "true"
+      GAMEMODE: creative
+      DIFFICULTY: normal
+      ALLOW_CHEATS: "true"
+      MAX_PLAYERS: 6
+      VIEW_DISTANCE: 32
+      TICK_DISTANCE: 6
+      ENABLE_LAN_VISIBILITY: "false"        # Harry's server already answers LAN on this machine
+      CONTENT_LOG_CONSOLE_OUTPUT_ENABLED: "true"
+    volumes:
+      - ./data:/data
+      - /etc/localtime:/etc/localtime:ro
